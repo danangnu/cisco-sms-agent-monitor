@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AgentMonitor (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "AgentMonitor (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

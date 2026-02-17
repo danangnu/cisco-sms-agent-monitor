@@ -1,0 +1,8 @@
+<Window
+    x:Class="AgentMonitor.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:AgentMonitor">
+
+    <Frame x:Name="RootFrame"/>
+</Window>
